@@ -1,9 +1,9 @@
 cask "monitor" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.6.120601"
-  sha256 arm:   "e7c356cdc0fd2a8c32e893fbff1e9f4654ca4c4274878c451f2f73b0c4308223",
-         intel: "dcc7dd89e9c3433c277bb146b5143d6bdd7360527b5a6248d9c39ace7048cf0a"
+  version "2.6.120701"
+  sha256 arm:   "b3e153d10b612c7c39995189722b21aef21684379b1131b1dc105c70b8a354c2",
+         intel: "6f56761c141f0168bce0f88d1273d5ac77aeaa9f8260bf269e372ea331877b07"
 
   url "https://github.com/RUNNERS-IM/monitor/releases/download/v#{version}/Monitor-#{version}-mac-#{arch}.dmg"
   name "Monitor"
