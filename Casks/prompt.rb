@@ -1,6 +1,6 @@
 cask "prompt" do
-  version "2.6.120701"
-  sha256 "7d4723feaba44b47bd3e8426a1789026a6a1d85ce7a40ad75cf2b088ae77ccd4"
+  version "2.6.121501"
+  sha256 "8f705ab33681a431a7ccfd770674ad2de92b2d1977a8769dd47a6b76d33adc8a"
 
   url "https://github.com/RUNNERS-IM/prompt/releases/download/v#{version}/prompt-macos-arm64.dmg"
   name "Prompt"
