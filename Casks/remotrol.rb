@@ -1,9 +1,9 @@
 cask "remotrol" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.6.120701"
-  sha256 arm:   "7b17db539cc8bf53f512fa635579d31c64a713583727ba82861649c1b124b295",
-         intel: "68b5247cc7153828c7be794c4105d584221b3e38ef952005b785bcbd8a674ee9"
+  version "2.6.121501"
+  sha256 arm:   "d059b6ba5ebf8eb4a0233a0ded9565bbcc70310035199a6cf46fc1cff469a33a",
+         intel: "df832c0b53f4cfbcd8198fb33017aafd0890a905b174d126688ed83c03c09a4c"
 
   url "https://github.com/RUNNERS-IM/remotrol/releases/download/v#{version}/Remotrol-#{version}-mac-#{arch}.dmg"
   name "Remotrol"
