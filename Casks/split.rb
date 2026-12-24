@@ -1,6 +1,6 @@
 cask "split" do
-  version "2.6.121902"
-  sha256 "4fd432a198459fb5bfbce8567aeb339cc4b49ef86f0e5b3bdbe43e4df3380c94"
+  version "2.6.122401"
+  sha256 "c3b8cc30109732d688e487f581ddbfbad537d342f02a1c0291bf42d5e72126fa"
 
   url "https://github.com/RUNNERS-IM/split/releases/download/v#{version}/Split-#{version}.dmg"
   name "Split"
