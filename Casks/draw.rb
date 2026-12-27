@@ -1,9 +1,9 @@
 cask "draw" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.6.122401"
-  sha256 arm:   "1d48d89a226cde5f6fee8d6cccba4830966c5ed1e6fc2f64b5fd98ba9c4a9906",
-         intel: "96d91fb46ac51dbca721897b6d400e31d4bfb159e37e716543af8794e70cc3f8"
+  version "2.6.122801"
+  sha256 arm:   "ed7246afccde0584813801f4cbada33adf21f24f8914a4a88eec3c4f706d99d8",
+         intel: "b1412c0eef8c93fa159f4fd5fb5d2b3feb6e03d9803f107efee903a489cd64ac"
 
   url "https://github.com/RUNNERS-IM/draw/releases/download/v#{version}/Draw-#{version}-mac-#{arch}.dmg"
   name "Draw"
