@@ -20,6 +20,7 @@ cask "split" do
   zap trash: [
     "~/Library/Application Support/Split",
     "~/Library/Caches/im.runners.Split",
+    "~/Library/Caches/im.runners.Split.ShipIt",
     "~/Library/HTTPStorages/im.runners.Split",
     "~/Library/Preferences/im.runners.Split.plist",
   ]
