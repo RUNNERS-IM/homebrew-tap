@@ -17,4 +17,13 @@ cask "prompt" do
   depends_on :macos
 
   app "Prompt.app"
+
+  zap trash: [
+    "~/Library/Application Support/Prompt",
+    "~/Library/Caches/im.runners.prompt.ShipIt",
+    "~/Library/Caches/orca-updater",
+    "~/Library/HTTPStorages/im.runners.prompt",
+    "~/Library/Preferences/im.runners.prompt.plist",
+    "~/Library/Saved Application State/im.runners.prompt.savedState",
+  ]
 end
